@@ -56,6 +56,19 @@ span.link {
   }
 }
 
+.resultsNotice {
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #000;
+  margin: 0 0 1rem;
+}
+
+@media screen and (max-width: 768px) {
+  .resultsNotice {
+    font-size: 1rem;
+  }
+}
+
 span.link:hover {
   color: #fff;
   background-color: #af3e92;

@@ -92,6 +92,11 @@ const MyPage = () => {
           {user?.guest === false ? <Link to="/profile"><span className={styles.link}>アカウント情報</span></Link> : null}
         </div>
         {guest && makeAccountAdvice}
+        {user?.guest === false && (
+          <p className={styles.resultsNotice}>
+            ※検査結果はマイページではご確認いただけませんので、ご了承ください。
+          </p>
+        )}
         {user?.guest === false ? <button onClick={handleLogout}>{logoutText}</button> : null}
         {user?.guest === true ? <Link to="/sign-up"><button>{registerText}</button></Link> : null}
       </div>
